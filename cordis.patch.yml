@@ -1,6 +1,6 @@
-# dsh-command-tabs bundle patch: register the /tabs slash command.
-# The plugin's apply() calls ctx.commands.register to add /tabs to the
-# command menu (the "+" button in the composer).
+# dsh-browser-tabs bundle patch: register the /tabs popupSelect command.
+# The client side registers /tabs as a popupSelect contribution; the host side
+# registers the /api/dsh-browser-tabs/pages route.
 - insert:
-    - id: command-tabs
-      name: 'dsh-command-tabs'
+    - id: browser-tabs
+      name: 'dsh-browser-tabs'

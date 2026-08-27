@@ -1,5 +1,5 @@
 {
-  "name": "dsh-command-tabs",
+  "name": "dsh-browser-tabs",
   "version": "0.1.0",
   "description": "DSH plugin: /tabs popupSelect to list and select browser tabs via chrome-devtools-mcp, writing the chosen URL into the composer.",
   "type": "module",
@@ -35,6 +35,17 @@
       "platform": "web"
     }
   },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "browser",
+    "tabs",
+    "chrome-devtools",
+    "mcp",
+    "popupSelect",
+    "slash-command"
+  ],
   "license": "MIT",
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
