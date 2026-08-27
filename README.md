@@ -18,7 +18,13 @@ A [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) plugin that adds a `/
 ## 📦 安装 / Install
 
 ```sh
-dsh plugin --profile web add github:<your-username>/dsh-browser-tabs
+dsh plugin --profile web add github:LWJ007/dsh-browser-tabs
+```
+
+或通过 git 地址安装：
+
+```sh
+dsh plugin --profile web add https://github.com/LWJ007/dsh-browser-tabs.git
 ```
 
 安装后**重启一次 `dsh`**（bundle 层在启动时组合）。
