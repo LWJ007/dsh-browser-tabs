@@ -29,6 +29,35 @@ dsh plugin --profile web add https://github.com/LWJ007/dsh-browser-tabs.git
 
 安装后**重启一次 `dsh`**（bundle 层在启动时组合）。
 
+### 🔧 安装排错 / Troubleshooting
+
+**错误 1：`ERR_PNPM_UNEXPECTED_STORE`（pnpm store 路径不一致）**
+
+这是 pnpm 的 store 路径问题，与插件本身无关。在 `C:\Users\lee.li\.dsh\profiles\web` 目录下重新安装依赖即可：
+
+```sh
+cd C:\Users\lee.li\.dsh\profiles\web
+pnpm install
+```
+
+或统一 store 路径：
+
+```sh
+pnpm config set store-dir C:\Users\lee.li\.dsh\.pnpm-store\v11 --global
+```
+
+**错误 2：`allowBuilds` 需要配置（git 托管插件构建被 pnpm 阻止）**
+
+在 `C:\Users\lee.li\.dsh\profiles\web\pnpm-workspace.yaml` 的 `allowBuilds` 下添加你的插件包名：
+
+```yaml
+allowBuilds:
+  node-pty: false
+  dsh-browser-tabs: true
+```
+
+然后重新执行安装命令。
+
 ### 前置条件 / Prerequisites
 
 1. DeepSeek Harness（`dsh`）web profile。
