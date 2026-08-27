@@ -1,0 +1,15 @@
+# Source and build
+src/
+node_modules/
+
+# Docs and meta (kept in repo, not in npm tarball)
+.git/
+.gitignore
+.github/
+CHANGELOG.md
+SECURITY.md
+README.md
+LICENSE
+
+# Logs
+*.log
